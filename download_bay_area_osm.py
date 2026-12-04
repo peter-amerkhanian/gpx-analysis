@@ -11,7 +11,7 @@ import osmnx as ox
 import pandas as pd
 from pathlib import Path
 
-from gpx_analysis.geo import (
+from gpx_analysis.geo.constants import (
     LOCAL_OSM_EDGES_PATH,
     LOCAL_OSM_EDGES_TILE_DIR,
     LOCAL_OSM_NETWORK_TYPE,
@@ -43,6 +43,63 @@ def _load_existing_metadata() -> dict[str, object]:
     if not METADATA_PATH.exists():
         return {}
     return json.loads(METADATA_PATH.read_text(encoding="utf-8"))
+
+
+def _save_cache(
+    nodes: gpd.GeoDataFrame,
+    edges: gpd.GeoDataFrame,
+    boundary: object,
+    boundary_crs: object,
+    completed_counties: set[str],
+) -> dict[str, object]:
+    """Persist the accumulated cache and completion list for resumable downloads."""
+    nodes = _spatially_sort_nodes(nodes)
+    edges = _spatially_sort_edges(edges)
+
+    print(f"Saving nodes to {LOCAL_OSM_NODES_PATH}...")
+    nodes.to_parquet(
+        LOCAL_OSM_NODES_PATH,
+        index=False,
+        write_covering_bbox=True,
+        row_group_size=PARQUET_ROW_GROUP_SIZE,
+    )
+    print(f"Saving edges to {LOCAL_OSM_EDGES_PATH}...")
+    edges.to_parquet(
+        LOCAL_OSM_EDGES_PATH,
+        index=False,
+        write_covering_bbox=True,
+        row_group_size=PARQUET_ROW_GROUP_SIZE,
+    )
+    print(f"Saving tiled nodes to {LOCAL_OSM_NODES_TILE_DIR}...")
+    node_tile_count = _write_tiled_parquet(nodes, LOCAL_OSM_NODES_TILE_DIR)
+    print(f"Saving tiled edges to {LOCAL_OSM_EDGES_TILE_DIR}...")
+    edge_tile_count = _write_tiled_parquet(edges, LOCAL_OSM_EDGES_TILE_DIR)
+
+    boundary_out = gpd.GeoDataFrame(
+        {"name": ["Configured Bay Area Counties"], "county_count": [len(BAY_AREA_COUNTIES)]},
+        geometry=[boundary],
+        crs=boundary_crs,
+    )
+    boundary_out.to_file(BOUNDARY_PATH, driver="GeoJSON")
+
+    metadata = {
+        "nodes_path": str(LOCAL_OSM_NODES_PATH),
+        "edges_path": str(LOCAL_OSM_EDGES_PATH),
+        "boundary_path": str(BOUNDARY_PATH),
+        "network_type": LOCAL_OSM_NETWORK_TYPE,
+        "counties": [county.name for county in BAY_AREA_COUNTIES if county.name in completed_counties],
+        "node_count": int(len(nodes)),
+        "edge_count": int(len(edges)),
+        "created_utc": datetime.now(UTC).isoformat(),
+        "osmnx_version": ox.__version__,
+        "build_method": "osmnx county-by-county Overpass download -> merged GeoParquet cache",
+        "parquet_row_group_size": PARQUET_ROW_GROUP_SIZE,
+        "tile_size_degrees": LOCAL_OSM_TILE_SIZE_DEG,
+        "node_tile_count": node_tile_count,
+        "edge_tile_count": edge_tile_count,
+    }
+    METADATA_PATH.write_text(json.dumps(metadata, indent=2), encoding="utf-8")
+    return metadata
 
 
 def _county_names() -> list[str]:
@@ -144,9 +201,11 @@ def main() -> None:
     OSM_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
     print("Geocoding county boundaries...")
+    boundary_frames = [_geocode_county_boundary(county) for county in BAY_AREA_COUNTIES]
     boundary_gdf = gpd.GeoDataFrame(
-        pd.concat([_geocode_county_boundary(county) for county in BAY_AREA_COUNTIES], ignore_index=True),
+        pd.concat(boundary_frames, ignore_index=True),
         geometry="geometry",
+        crs=boundary_frames[0].crs,
     )
     boundary = boundary_gdf.geometry.union_all()
     boundary_crs = boundary_gdf.crs
@@ -158,6 +217,7 @@ def main() -> None:
         LOCAL_OSM_NODES_PATH.exists()
         and LOCAL_OSM_EDGES_PATH.exists()
         and existing_counties.issubset(configured_counties)
+        and set(existing_metadata.get("counties", [])).issubset(configured_counties)
     )
     if existing_cache_available:
         print(f"Loading existing nodes from {LOCAL_OSM_NODES_PATH}...")
@@ -181,57 +241,15 @@ def main() -> None:
         county_nodes, county_edges = _download_county_graph(county)
         nodes_out = _combine_nodes(nodes_out, county_nodes)
         edges_out = _combine_edges(edges_out, county_edges)
+        existing_counties.add(county.name)
         print(
             f"Merged {county.name}: {len(county_nodes):,} nodes, {len(county_edges):,} edges. "
             f"Current cache: {len(nodes_out):,} nodes, {len(edges_out):,} edges."
         )
+        metadata = _save_cache(nodes_out, edges_out, boundary, boundary_crs, existing_counties)
 
-    nodes_out = _spatially_sort_nodes(nodes_out)
-    edges_out = _spatially_sort_edges(edges_out)
-
-    print(f"Saving nodes to {LOCAL_OSM_NODES_PATH}...")
-    nodes_out.to_parquet(
-        LOCAL_OSM_NODES_PATH,
-        index=False,
-        write_covering_bbox=True,
-        row_group_size=PARQUET_ROW_GROUP_SIZE,
-    )
-    print(f"Saving edges to {LOCAL_OSM_EDGES_PATH}...")
-    edges_out.to_parquet(
-        LOCAL_OSM_EDGES_PATH,
-        index=False,
-        write_covering_bbox=True,
-        row_group_size=PARQUET_ROW_GROUP_SIZE,
-    )
-    print(f"Saving tiled nodes to {LOCAL_OSM_NODES_TILE_DIR}...")
-    node_tile_count = _write_tiled_parquet(nodes_out, LOCAL_OSM_NODES_TILE_DIR)
-    print(f"Saving tiled edges to {LOCAL_OSM_EDGES_TILE_DIR}...")
-    edge_tile_count = _write_tiled_parquet(edges_out, LOCAL_OSM_EDGES_TILE_DIR)
-
-    boundary_out = gpd.GeoDataFrame(
-        {"name": ["Configured Bay Area Counties"], "county_count": [len(BAY_AREA_COUNTIES)]},
-        geometry=[boundary],
-        crs=boundary_crs,
-    )
-    boundary_out.to_file(BOUNDARY_PATH, driver="GeoJSON")
-
-    metadata = {
-        "nodes_path": str(LOCAL_OSM_NODES_PATH),
-        "edges_path": str(LOCAL_OSM_EDGES_PATH),
-        "boundary_path": str(BOUNDARY_PATH),
-        "network_type": LOCAL_OSM_NETWORK_TYPE,
-        "counties": _county_names(),
-        "node_count": int(len(nodes_out)),
-        "edge_count": int(len(edges_out)),
-        "created_utc": datetime.now(UTC).isoformat(),
-        "osmnx_version": ox.__version__,
-        "build_method": "osmnx county-by-county Overpass download -> merged GeoParquet cache",
-        "parquet_row_group_size": PARQUET_ROW_GROUP_SIZE,
-        "tile_size_degrees": LOCAL_OSM_TILE_SIZE_DEG,
-        "node_tile_count": node_tile_count,
-        "edge_tile_count": edge_tile_count,
-    }
-    METADATA_PATH.write_text(json.dumps(metadata, indent=2), encoding="utf-8")
+    if not missing_counties:
+        metadata = _save_cache(nodes_out, edges_out, boundary, boundary_crs, existing_counties)
 
     print("Finished.")
     print(f"Nodes: {metadata['node_count']:,}")
