@@ -32,11 +32,12 @@ format:
 <select id="mobile-route-bart" class="form-select">
 <option value="">All stations</option>
 <option value="Union City">Union City</option>
-<option value="El Cerrito del Norte">El Cerrito del Norte</option>
+<option value="Lake Merritt">Lake Merritt</option>
 <option value="Richmond">Richmond</option>
+<option value="North Berkeley">North Berkeley</option>
 <option value="San Leandro">San Leandro</option>
 <option value="MacArthur">MacArthur</option>
-<option value="Lake Merritt">Lake Merritt</option>
+<option value="El Cerrito del Norte">El Cerrito del Norte</option>
 </select>
 </div>
 <div class="mobile-route-control">
@@ -63,7 +64,22 @@ format:
 <p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#ffffbf;">54%</span></p>
 </div>
 </article>
-<article class="mobile-route-card" data-bart="El Cerrito del Norte" data-miles="17.84" data-elevation="1588.00" data-time="130" data-danger-zone="2.00" data-road-quality="43" data-has-gravel="true">
+<article class="mobile-route-card" data-bart="North Berkeley" data-miles="17.16" data-elevation="1170.00" data-time="116" data-danger-zone="0.60" data-road-quality="49" data-has-gravel="true">
+<div class="mobile-route-heading">
+<p class="mobile-route-title"><a style="color:DodgerBlue;" href="routes/berkeley-to-richmond-loop.html">Berkeley to Richmond Loop <span><span style="color: chocolate;">(29% Gravel)</span>, <span style="color: forestgreen;">(26% Cycleway)</span></span></a></p>
+<div class="mobile-route-tags"><span class="mobile-route-tag">Spruce ↑</span><span class="mobile-route-tag">Wildcat Creek ↓</span></div>
+</div>
+<div class="mobile-route-elevation" aria-hidden="true"><img src="data/routes/berkeley-to-richmond-loop/profile.svg" alt="" loading="lazy"></div>
+<div class="mobile-route-metrics">
+<p><span class="mobile-route-label">BART</span><br>North Berkeley</p>
+<p><span class="mobile-route-label">Miles</span><br>17.16</p>
+<p><span class="mobile-route-label">Elev. Gain</span><br>1170.0 ft</p>
+<p><span class="mobile-route-label">Time</span><br>~2:00</p>
+<p><span class="mobile-route-label">Danger Zone</span><br>0.60 mi</p>
+<p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#ffffbf;">49%</span></p>
+</div>
+</article>
+<article class="mobile-route-card" data-bart="El Cerrito del Norte" data-miles="17.84" data-elevation="1588.00" data-time="130" data-danger-zone="1.30" data-road-quality="43" data-has-gravel="true">
 <div class="mobile-route-heading">
 <p class="mobile-route-title"><a style="color:DodgerBlue;" href="routes/weeknight-alvarado-meadows-conlon.html">Weeknight Alvarado Gravel <span><span style="color: chocolate;">(60% Gravel)</span></span></a></p>
 <div class="mobile-route-tags"><span class="mobile-route-tag">Wildcat Creek ↑</span><span class="mobile-route-tag">Meadows Canyon ↑</span><span class="mobile-route-tag">Conlon Trail ↓</span><span class="mobile-route-tag">Wildcat Creek</span></div>
@@ -74,7 +90,7 @@ format:
 <p><span class="mobile-route-label">Miles</span><br>17.84</p>
 <p><span class="mobile-route-label">Elev. Gain</span><br>1588.0 ft</p>
 <p><span class="mobile-route-label">Time</span><br>~2:10</p>
-<p><span class="mobile-route-label">Danger Zone</span><br>2.00 mi</p>
+<p><span class="mobile-route-label">Danger Zone</span><br>1.30 mi</p>
 <p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#ffffbf;">43%</span></p>
 </div>
 </article>
@@ -93,7 +109,7 @@ format:
 <p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#d9ef8b;">56%</span></p>
 </div>
 </article>
-<article class="mobile-route-card" data-bart="El Cerrito del Norte" data-miles="19.86" data-elevation="1816.00" data-time="144" data-danger-zone="1.50" data-road-quality="86" data-has-gravel="true">
+<article class="mobile-route-card" data-bart="El Cerrito del Norte" data-miles="19.86" data-elevation="1816.00" data-time="144" data-danger-zone="0.60" data-road-quality="86" data-has-gravel="true">
 <div class="mobile-route-heading">
 <p class="mobile-route-title"><a style="color:DodgerBlue;" href="routes/arlington-to-wildcat-creek.html">Arli-spruce <span><span style="color: chocolate;">(25% Gravel)</span></span></a></p>
 <div class="mobile-route-tags"><span class="mobile-route-tag">Arlington ↑</span><span class="mobile-route-tag">Spruce ↑</span><span class="mobile-route-tag">Wildcat Creek ↓</span></div>
@@ -104,7 +120,7 @@ format:
 <p><span class="mobile-route-label">Miles</span><br>19.86</p>
 <p><span class="mobile-route-label">Elev. Gain</span><br>1816.0 ft</p>
 <p><span class="mobile-route-label">Time</span><br>~2:20</p>
-<p><span class="mobile-route-label">Danger Zone</span><br>1.50 mi</p>
+<p><span class="mobile-route-label">Danger Zone</span><br>0.60 mi</p>
 <p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#1a9850;">86%</span></p>
 </div>
 </article>
@@ -123,7 +139,7 @@ format:
 <p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#ffffbf;">54%</span></p>
 </div>
 </article>
-<article class="mobile-route-card" data-bart="MacArthur" data-miles="24.39" data-elevation="2301.00" data-time="172" data-danger-zone="1.40" data-road-quality="60" data-has-gravel="true">
+<article class="mobile-route-card" data-bart="MacArthur" data-miles="24.39" data-elevation="2301.00" data-time="172" data-danger-zone="1.20" data-road-quality="60" data-has-gravel="true">
 <div class="mobile-route-heading">
 <p class="mobile-route-title"><a style="color:DodgerBlue;" href="routes/bbr-skyline-brandon.html">OAK Hills round Lake Chabot <span><span style="color: chocolate;">(20% Gravel)</span></span></a></p>
 <div class="mobile-route-tags"><span class="mobile-route-tag">Wildwood+Leimert ↑</span><span class="mobile-route-tag">Butters Canyon ↑</span><span class="mobile-route-tag">Skyline ↓</span><span class="mobile-route-tag">Brandon Trail ↑</span><span class="mobile-route-tag">Lake Chabot</span></div>
@@ -134,7 +150,7 @@ format:
 <p><span class="mobile-route-label">Miles</span><br>24.39</p>
 <p><span class="mobile-route-label">Elev. Gain</span><br>2301.0 ft</p>
 <p><span class="mobile-route-label">Time</span><br>~2:50</p>
-<p><span class="mobile-route-label">Danger Zone</span><br>1.40 mi</p>
+<p><span class="mobile-route-label">Danger Zone</span><br>1.20 mi</p>
 <p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#d9ef8b;">60%</span></p>
 </div>
 </article>
@@ -168,7 +184,7 @@ format:
 <p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#d9ef8b;">56%</span></p>
 </div>
 </article>
-<article class="mobile-route-card" data-bart="MacArthur" data-miles="27.15" data-elevation="2589.00" data-time="186" data-danger-zone="0.80" data-road-quality="73" data-has-gravel="true">
+<article class="mobile-route-card" data-bart="MacArthur" data-miles="27.15" data-elevation="2589.00" data-time="186" data-danger-zone="0.60" data-road-quality="73" data-has-gravel="true">
 <div class="mobile-route-heading">
 <p class="mobile-route-title"><a style="color:DodgerBlue;" href="routes/bbr-skyline-chabot.html">OAK Hills Ridge Ride <span><span style="color: chocolate;">(11% Gravel)</span></span></a></p>
 <div class="mobile-route-tags"><span class="mobile-route-tag">Tunnel ↑</span><span class="mobile-route-tag">Pinehurst ↓</span><span class="mobile-route-tag">Goldenrod Trail ↓</span></div>
@@ -179,7 +195,7 @@ format:
 <p><span class="mobile-route-label">Miles</span><br>27.15</p>
 <p><span class="mobile-route-label">Elev. Gain</span><br>2589.0 ft</p>
 <p><span class="mobile-route-label">Time</span><br>~3:10</p>
-<p><span class="mobile-route-label">Danger Zone</span><br>0.80 mi</p>
+<p><span class="mobile-route-label">Danger Zone</span><br>0.60 mi</p>
 <p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#91cf60;">73%</span></p>
 </div>
 </article>
@@ -198,7 +214,7 @@ format:
 <p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#fc8d59;">21%</span></p>
 </div>
 </article>
-<article class="mobile-route-card" data-bart="El Cerrito del Norte" data-miles="31.54" data-elevation="2963.00" data-time="219" data-danger-zone="1.00" data-road-quality="92" data-has-gravel="true">
+<article class="mobile-route-card" data-bart="El Cerrito del Norte" data-miles="31.54" data-elevation="2963.00" data-time="219" data-danger-zone="0.60" data-road-quality="92" data-has-gravel="true">
 <div class="mobile-route-heading">
 <p class="mobile-route-title"><a style="color:DodgerBlue;" href="routes/three-bears-gravel-loop.html">Three Wild Bears <span><span style="color: chocolate;">(20% Gravel)</span></span></a></p>
 <div class="mobile-route-tags"><span class="mobile-route-tag">3 Bears</span><span class="mobile-route-tag">Wildcat Canyon ↑</span><span class="mobile-route-tag">Meadows Canyon ↓</span><span class="mobile-route-tag">Wildcat Creek</span></div>
@@ -209,8 +225,38 @@ format:
 <p><span class="mobile-route-label">Miles</span><br>31.54</p>
 <p><span class="mobile-route-label">Elev. Gain</span><br>2963.0 ft</p>
 <p><span class="mobile-route-label">Time</span><br>~3:40</p>
-<p><span class="mobile-route-label">Danger Zone</span><br>1.00 mi</p>
+<p><span class="mobile-route-label">Danger Zone</span><br>0.60 mi</p>
 <p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#1a9850;">92%</span></p>
+</div>
+</article>
+<article class="mobile-route-card" data-bart="El Cerrito del Norte" data-miles="40.59" data-elevation="3881.00" data-time="285" data-danger-zone="0.00" data-road-quality="87" data-has-gravel="true">
+<div class="mobile-route-heading">
+<p class="mobile-route-title"><a style="color:DodgerBlue;" href="routes/gravel-ridge-ride.html">Gravel Ridge Ride <span><span style="color: chocolate;">(45% Gravel)</span></span></a></p>
+<div class="mobile-route-tags"><span class="mobile-route-tag">Wildcat Creek ↑</span><span class="mobile-route-tag">Meadows Canyon ↑</span><span class="mobile-route-tag">Grizzly Peak</span><span class="mobile-route-tag">Brandon Trail ↓</span><span class="mobile-route-tag">Lake Chabot</span></div>
+</div>
+<div class="mobile-route-elevation" aria-hidden="true"><img src="data/routes/gravel-ridge-ride/profile.svg" alt="" loading="lazy"></div>
+<div class="mobile-route-metrics">
+<p><span class="mobile-route-label">BART</span><br>El Cerrito del Norte</p>
+<p><span class="mobile-route-label">Miles</span><br>40.59</p>
+<p><span class="mobile-route-label">Elev. Gain</span><br>3881.0 ft</p>
+<p><span class="mobile-route-label">Time</span><br>~4:40</p>
+<p><span class="mobile-route-label">Danger Zone</span><br>0.00 mi</p>
+<p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#1a9850;">87%</span></p>
+</div>
+</article>
+<article class="mobile-route-card" data-bart="MacArthur" data-miles="50.33" data-elevation="5017.00" data-time="344" data-danger-zone="1.90" data-road-quality="90" data-has-gravel="false">
+<div class="mobile-route-heading">
+<p class="mobile-route-title"><a style="color:DodgerBlue;" href="routes/big-50-bear.html">50 mile 3 Bear</a></p>
+<div class="mobile-route-tags"><span class="mobile-route-tag">Wildwood+Leimert ↑</span><span class="mobile-route-tag">Butters Canyon ↑</span><span class="mobile-route-tag">3 Bears</span><span class="mobile-route-tag">Wildcat Canyon ↑</span></div>
+</div>
+<div class="mobile-route-elevation" aria-hidden="true"><img src="data/routes/big-50-bear/profile.svg" alt="" loading="lazy"></div>
+<div class="mobile-route-metrics">
+<p><span class="mobile-route-label">BART</span><br>MacArthur</p>
+<p><span class="mobile-route-label">Miles</span><br>50.33</p>
+<p><span class="mobile-route-label">Elev. Gain</span><br>5017.0 ft</p>
+<p><span class="mobile-route-label">Time</span><br>~5:40</p>
+<p><span class="mobile-route-label">Danger Zone</span><br>1.90 mi</p>
+<p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#1a9850;">90%</span></p>
 </div>
 </article>
 </div>

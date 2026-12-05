@@ -94,8 +94,8 @@ Note that maximum speeds are based on physical model of a rider, subjected to an
   <tbody>
     <tr>
       <td>1. Apay Way: steep descent</td>
-      <td>-7.7%</td>
-      <td>45.7 mph</td>
+      <td>-9.0%</td>
+      <td>43.7 mph</td>
       <td>Gravel</td>
       <td>0.3</td>
     </tr>
@@ -121,24 +121,17 @@ Note that maximum speeds are based on physical model of a rider, subjected to an
   <tbody>
     <tr>
       <td>TOTAL</td>
-      <td>-5.7%</td>
-      <td>45.7 mph</td>
-      <td>Gravel</td>
-      <td>0.6</td>
-    </tr>
-    <tr>
-      <td>1. Apay Way: steep descent</td>
-      <td>-7.7%</td>
-      <td>45.7 mph</td>
+      <td>-9.0%</td>
+      <td>43.7 mph</td>
       <td>Gravel</td>
       <td>0.3</td>
     </tr>
     <tr>
-      <td>2. Apay Way: light descent</td>
-      <td>-3.0%</td>
-      <td>25.6 mph</td>
+      <td>1. Apay Way: steep descent</td>
+      <td>-9.0%</td>
+      <td>43.7 mph</td>
       <td>Gravel</td>
-      <td>0.2</td>
+      <td>0.3</td>
     </tr>
   </tbody>
 </table>

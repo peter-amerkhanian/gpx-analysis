@@ -5,7 +5,7 @@ import geopandas as gpd
 import pandas as pd
 
 from .columns import _add_google_maps_details
-from .folium_base import add_map_elements
+from .folium_base import DEFAULT_MAP_TILES, add_map_elements
 from .formatters import (
     _format_average_grade_label,
     _format_percent,
@@ -171,7 +171,7 @@ def make_chunk_map(
     gdf_segments: gpd.GeoDataFrame,
     popup_cols: list[str] | None = None,
     tooltip_fields: list[str] | None = None,
-    tiles: str = "CartoDB Voyager",
+    tiles: str = DEFAULT_MAP_TILES,
     show_gravel_overlay: bool = True,
 ) -> folium.Map:
     """Build a Folium map with chunk-state colored segments and chunk detail popups/tooltips."""
@@ -184,7 +184,7 @@ def make_chunk_map(
     frame["Segment"] = frame["step"].astype("Int64").astype(str)
     frame = _add_google_maps_details(frame)
     frame["Road Name"] = frame["osm_name"].fillna("Unknown Road")
-    frame["Turn"] = frame["step_turn"].round(2).astype(str) + "Â°"
+    frame["Turn"] = frame["step_turn"].round(2).astype(str) + "°"
     frame["Grade"] = frame["step_grade"].multiply(100).round(2).astype(str) + "%"
     frame["Chunk Avg Grade"] = frame["chunk_avg_grade"].multiply(100).round(2).astype(str) + "%"
     frame["Chunk Distance (ft)"] = frame["chunk_dist_ft"].round(0).astype("Int64").astype(str)

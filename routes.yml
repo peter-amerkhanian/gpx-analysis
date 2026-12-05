@@ -18,6 +18,18 @@ routes:
   - slug: tunnel-to-claremont-loop
     title: Quick Tunnel Trip
     source: gpx_data\Tunnel to Claremont Loop.gpx
+
+  - slug: big-50-bear
+    title: 50 mile 3 Bear
+    source: gpx_data\50_mi_oakland_bear.gpx
+
+  - slug: gravel-ridge-ride
+    title: Gravel Ridge Ride
+    source: gpx_data\Gravel_Ridge_Ride.gpx
+  
+  - slug: berkeley-to-richmond-loop
+    title: Berkeley to Richmond Loop
+    source: gpx_data\Berkeley_to_Richmond_Loop.gpx
   
   - slug: merrit-to-lamorinda
     title: Lake Merritt to Lamorinda

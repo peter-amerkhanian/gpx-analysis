@@ -63,7 +63,7 @@
     "start_bart_station": "El Cerrito del Norte",
     "end_bart_station": "El Cerrito del Norte",
     "bart_station": "El Cerrito del Norte",
-    "priority_descent_mi": 2.0,
+    "priority_descent_mi": 1.3,
     "estimated_time_min": 130.0,
     "estimated_time_display": "2:10"
   }

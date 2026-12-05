@@ -26,7 +26,7 @@ from .columns import (
     prepare_segment_display_columns,
 )
 from .geometry import _frames_share_route_overlap, _route_overlap_pass_indexes
-from .folium_base import add_map_elements
+from .folium_base import DEFAULT_MAP_TILES, DEFAULT_ROUTE_MAP_TILES, add_map_elements
 from .maps import (
     make_grade_map,
     make_hazard_map,
@@ -39,6 +39,8 @@ __all__ = [
     "CHUNK_STATE_COLORS",
     "DEFAULT_HAZARD_COLORS",
     "DEFAULT_HAZARD_PROFILE",
+    "DEFAULT_MAP_TILES",
+    "DEFAULT_ROUTE_MAP_TILES",
     "DETAILED_HAZARD_COLORS",
     "HAZARD_PROFILE_COLORS",
     "HAZARD_PROFILE_LABELS",

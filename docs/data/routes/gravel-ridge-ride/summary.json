@@ -1,0 +1,76 @@
+{
+  "route": {
+    "slug": "gravel-ridge-ride",
+    "source": "gpx_data\\Gravel_Ridge_Ride.gpx",
+    "title": "Gravel Ridge Ride",
+    "reverse": false,
+    "links": {
+      "strava_effort": null
+    },
+    "media": {
+      "hero_image": null,
+      "gallery": []
+    }
+  },
+  "summary": {
+    "point_count": 2722,
+    "segment_count": 2721,
+    "distance_m": 65328.82,
+    "distance_mi": 40.59,
+    "elevation_gain_m": 1183.0,
+    "elevation_gain_ft": 3881.0,
+    "elevation_loss_m": 1189.0,
+    "elevation_loss_ft": 3899.0,
+    "max_elevation_m": 510.0,
+    "max_elevation_ft": 1675.0,
+    "start": {
+      "lat": 37.92527,
+      "lon": -122.31669
+    },
+    "end": {
+      "lat": 37.72163,
+      "lon": -122.16036
+    },
+    "gravel_percent": 45.2,
+    "cycleway_percent": 0.1,
+    "road_quality_score": 87,
+    "route_tags": [
+      {
+        "label": "Wildcat Creek \u2191",
+        "distance_ft": 21337.0,
+        "elevation_ft": 206.0,
+        "threshold_ft": 10000.0
+      },
+      {
+        "label": "Meadows Canyon \u2191",
+        "distance_ft": 7599.0,
+        "elevation_ft": 407.0,
+        "threshold_ft": 7000.0
+      },
+      {
+        "label": "Grizzly Peak",
+        "distance_ft": 28895.0,
+        "elevation_ft": 151.0,
+        "threshold_ft": 24000.0
+      },
+      {
+        "label": "Brandon Trail \u2193",
+        "distance_ft": 31489.0,
+        "elevation_ft": -352.0,
+        "threshold_ft": 15000.0
+      },
+      {
+        "label": "Lake Chabot",
+        "distance_ft": 16815.0,
+        "elevation_ft": -160.0,
+        "threshold_ft": 12000.0
+      }
+    ],
+    "start_bart_station": "El Cerrito del Norte",
+    "end_bart_station": "San Leandro",
+    "bart_station": "El Cerrito del Norte",
+    "priority_descent_mi": 0.0,
+    "estimated_time_min": 285.0,
+    "estimated_time_display": "4:40"
+  }
+}

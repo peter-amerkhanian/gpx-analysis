@@ -14,6 +14,13 @@ from .geometry import (
     _route_overlap_pass_indexes,
     _overlap_ignore_value,
 )
+
+# Shared default basemap for every route visualization. Callers can still
+# override it through each map builder's ``tiles`` argument.
+DEFAULT_MAP_TILES = "Esri.WorldGrayCanvas"
+DEFAULT_ROUTE_MAP_TILES = "openstreetmap"
+
+
 def _remove_geojson_layers(m: folium.Map) -> None:
     """Remove existing GeoJson layers so split overlays can replace the default route layer."""
     geojson_child_keys = [

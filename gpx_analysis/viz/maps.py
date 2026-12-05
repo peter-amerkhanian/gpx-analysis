@@ -7,7 +7,12 @@ import geopandas as gpd
 import pandas as pd
 
 from .columns import _add_google_maps_details, _select_present_columns, prepare_segment_display_columns
-from .folium_base import _present_interaction_fields, add_map_elements
+from .folium_base import (
+    DEFAULT_MAP_TILES,
+    DEFAULT_ROUTE_MAP_TILES,
+    _present_interaction_fields,
+    add_map_elements,
+)
 from .palettes import (
     DEFAULT_HAZARD_PROFILE,
     HazardProfileName,
@@ -20,7 +25,7 @@ def make_hazard_map(
     hazard_colors: Mapping[str, str] | None = None,
     popup_cols: list[str] | None = ["Road Name", "Ride Type", "Turn", "Grade", "Hazard Grade", "More Details"],
     tooltip_fields: list[str] | None = ['Segment', 'Road Name', 'Ride Type', "More Details"],
-    tiles: str = "CartoDB Voyager",
+    tiles: str = DEFAULT_MAP_TILES,
     hazard_profile: HazardProfileName = DEFAULT_HAZARD_PROFILE,
     show_gravel_overlay: bool = False,
 ) -> folium.Map:
@@ -84,7 +89,7 @@ def make_hazard_map(
 
 def make_route_overview_map(
     gdf_segments: gpd.GeoDataFrame,
-    tiles: str = "openstreetmap",
+    tiles: str = DEFAULT_ROUTE_MAP_TILES,
     show_gravel_overlay: bool = True,
 ) -> folium.Map:
     """Build a simple route overview map with direction arrows."""
@@ -174,7 +179,7 @@ def make_grade_map(
     smoothing_window_m: float = 180.0,
     popup_cols: list[str] | None = None,
     tooltip_fields: list[str] | None = None,
-    tiles: str = "CartoDB Positron",
+    tiles: str = DEFAULT_MAP_TILES,
     cmap: str = "RdYlGn",
     vmin: float = -0.1,
     vmax: float = 0.1,
@@ -259,7 +264,7 @@ def make_road_quality_map(
     gdf_segments: gpd.GeoDataFrame,
     popup_cols: list[str] | None = ["mtc_road_name", 'Road Quality', 'mtc_pci_info', 'mtc_pci_date',"Ride Type", "Turn", "Grade", "More Details"],
     tooltip_fields: list[str] | None = ['Segment', 'Road Quality', "More Details"],
-    tiles: str = "Cartodb Positron",
+    tiles: str = DEFAULT_MAP_TILES,
     hazard_profile: HazardProfileName = DEFAULT_HAZARD_PROFILE,
     show_gravel_overlay: bool = False,
 ) -> folium.Map:

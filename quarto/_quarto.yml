@@ -9,7 +9,8 @@ project:
   - about.qmd
   - routes/*.qmd
 website:
-  title: "\U0001F687BART Rides\U0001F6B2"
+  title: "\U0001F687Peter's Rides\U0001F6B2"
+  page-footer: "Peter Amerkhanian 2026"
   navbar:
     left:
     - href: index.qmd
@@ -26,6 +27,12 @@ website:
         text: OAK Hills Loop
       - href: routes/tunnel-to-claremont-loop.qmd
         text: Quick Tunnel Trip
+      - href: routes/big-50-bear.qmd
+        text: 50 mile 3 Bear
+      - href: routes/gravel-ridge-ride.qmd
+        text: Gravel Ridge Ride
+      - href: routes/berkeley-to-richmond-loop.qmd
+        text: Berkeley to Richmond Loop
       - href: routes/merrit-to-lamorinda.qmd
         text: Lake Merritt to Lamorinda
       - href: routes/bbr-skyline-chabot.qmd

@@ -114,66 +114,45 @@ Note that maximum speeds are based on physical model of a rider, subjected to an
   <tbody>
     <tr>
       <td>TOTAL</td>
-      <td>-5.6%</td>
-      <td>42.3 mph</td>
-      <td>58%</td>
-      <td>6.1</td>
+      <td>-7.8%</td>
+      <td>39.3 mph</td>
+      <td>67%</td>
+      <td>3.1</td>
     </tr>
     <tr>
       <td>1. Linda Avenue: light descent</td>
-      <td>-3.5%</td>
-      <td>25.6 mph</td>
+      <td>-5.1%</td>
+      <td>22.6 mph</td>
       <td>100%</td>
-      <td>0.5</td>
+      <td>0.3</td>
     </tr>
     <tr>
       <td>2. Saint James Drive: light descent</td>
-      <td>-4.3%</td>
-      <td>25.5 mph</td>
-      <td>62%</td>
-      <td>0.3</td>
-    </tr>
-    <tr>
-      <td>3. Leimert Boulevard: light descent</td>
-      <td>-5.6%</td>
-      <td>30.9 mph</td>
-      <td>85%</td>
+      <td>-5.1%</td>
+      <td>23.0 mph</td>
+      <td>52%</td>
       <td>0.2</td>
     </tr>
     <tr>
-      <td>4. Skyline Boulevard: light descent</td>
-      <td>-3.9%</td>
-      <td>23.9 mph</td>
-      <td>0%</td>
-      <td>0.4</td>
-    </tr>
-    <tr>
-      <td>5. Skyline Boulevard: descent</td>
-      <td>-4.3%</td>
-      <td>32.4 mph</td>
-      <td>0%</td>
-      <td>0.8</td>
-    </tr>
-    <tr>
-      <td>6. Grizzly Peak Boulevard: light descent</td>
-      <td>-2.8%</td>
-      <td>21.3 mph</td>
-      <td>81%</td>
+      <td>3. Grizzly Peak Boulevard: light descent</td>
+      <td>-5.4%</td>
+      <td>25.5 mph</td>
+      <td>100%</td>
       <td>0.3</td>
     </tr>
     <tr>
-      <td>7. Claremont Avenue: steep descent</td>
-      <td>-8.2%</td>
-      <td>42.3 mph</td>
-      <td>64%</td>
-      <td>2.5</td>
+      <td>4. Claremont Avenue: steep descent</td>
+      <td>-9.1%</td>
+      <td>39.3 mph</td>
+      <td>56%</td>
+      <td>2.0</td>
     </tr>
     <tr>
-      <td>8. Russell Street: light descent</td>
-      <td>-3.2%</td>
-      <td>26.0 mph</td>
-      <td>79%</td>
-      <td>1.1</td>
+      <td>5. Russell Street: light descent</td>
+      <td>-5.6%</td>
+      <td>23.0 mph</td>
+      <td>100%</td>
+      <td>0.2</td>
     </tr>
   </tbody>
 </table>

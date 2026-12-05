@@ -19,10 +19,18 @@ DESCENT_CHUNK_STATE_COLORS = {
 def detect_descent_chunks(
     df: pd.DataFrame,
     peak_speed_mph: float = 20.0,
-    end_speed_mph: float = 5,
+    end_speed_mph: float = 15.0,
     min_chunk_dist_mi: float = 0.2,
+    dangerous_speed_mph: float = 51.0,
+    steep_speed_mph: float = 38.0,
+    descent_speed_mph: float = 28.0,
 ) -> pd.DataFrame:
-    """Classify sustained coasting-speed descent chunks."""
+    """Classify sustained coasting-speed descent chunks using configurable cutoffs."""
+    if not dangerous_speed_mph >= steep_speed_mph >= descent_speed_mph:
+        raise ValueError(
+            "Speed cutoffs must satisfy dangerous_speed_mph >= "
+            "steep_speed_mph >= descent_speed_mph."
+        )
     min_chunk_dist_ft = min_chunk_dist_mi * 5280
     frame = df.copy()
     if "time" in frame.columns and frame["time"].notna().any():
@@ -76,7 +84,12 @@ def detect_descent_chunks(
             if float(grade_weights.sum()) > 0
             else pd.NA
         )
-        state = _descent_state_from_max_speed(max_speed_mph)
+        state = _descent_state_from_max_speed(
+            max_speed_mph,
+            dangerous_speed_mph=dangerous_speed_mph,
+            steep_speed_mph=steep_speed_mph,
+            descent_speed_mph=descent_speed_mph,
+        )
 
         frame.loc[indices, "descent_chunk_state"] = state
         frame.loc[indices, "descent_chunk_label"] = state
@@ -101,12 +114,17 @@ def detect_descent_chunks(
     return frame
 
 
-def _descent_state_from_max_speed(max_speed_mph: float) -> str:
-    if max_speed_mph >= 51.0:
+def _descent_state_from_max_speed(
+    max_speed_mph: float,
+    dangerous_speed_mph: float = 51.0,
+    steep_speed_mph: float = 38.0,
+    descent_speed_mph: float = 28.0,
+) -> str:
+    if max_speed_mph >= dangerous_speed_mph:
         return "dangerous descent"
-    if max_speed_mph >= 41.0:
+    if max_speed_mph >= steep_speed_mph:
         return "steep descent"
-    if max_speed_mph >= 31.0:
+    if max_speed_mph >= descent_speed_mph:
         return "descent"
     return "light descent"
 
@@ -365,7 +383,7 @@ def make_descent_chunk_map(
     gdf_segments: gpd.GeoDataFrame,
     popup_cols: list[str] | None = None,
     tooltip_fields: list[str] | None = None,
-    tiles: str = "CartoDB Voyager",
+    tiles: str = "Esri.WorldGrayCanvas",
     show_gravel_overlay: bool = True,
 ) -> folium.Map:
     """Build a Folium map showing descent chunks from coasting speed."""

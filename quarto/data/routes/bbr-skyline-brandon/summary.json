@@ -69,7 +69,7 @@
     "start_bart_station": "MacArthur",
     "end_bart_station": "San Leandro",
     "bart_station": "MacArthur",
-    "priority_descent_mi": 1.4,
+    "priority_descent_mi": 1.2,
     "estimated_time_min": 172.0,
     "estimated_time_display": "2:50"
   }

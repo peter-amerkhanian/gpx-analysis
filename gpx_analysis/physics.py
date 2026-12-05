@@ -314,9 +314,9 @@ def _smooth_grade_by_distance(
     return smoothed
 
 def compute_coast_speed(df, v0=0.0,
-                        m_lb=190,        # kg (rider + bike)
+                        m_lb=170,        # kg (rider + bike)
                         CdA=0.50,      # m^2
-                        Crr=0.008,     # -
+                        Crr=0.016,     # -
                         rho=1.225,     # kg/m^3
                         g=9.81,
                         grade_smoothing_window_m=30.0):

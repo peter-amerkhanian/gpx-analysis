@@ -61,9 +61,7 @@ def prepare_segment_display_columns(
     )
     frame["Segment"] = frame["step"].astype("Int64").astype(str)
     frame = _add_google_maps_details(frame)
-    frame["Turn"] = (
-        frame["step_turn"].round(2).astype(str) + "Â°"
-    )
+    frame["Turn"] = frame["step_turn"].round(2).astype(str) + "°"
     frame["Grade"] = (
         frame["step_grade"].multiply(100).round(2).astype(str) + "%"
     )

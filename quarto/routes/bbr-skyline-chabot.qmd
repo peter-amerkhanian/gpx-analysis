@@ -20,7 +20,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 ```{=html}
-<article class="mobile-route-card" data-bart="MacArthur" data-miles="27.15" data-elevation="2589.00" data-time="186" data-danger-zone="0.80" data-road-quality="73" data-has-gravel="true">
+<article class="mobile-route-card" data-bart="MacArthur" data-miles="27.15" data-elevation="2589.00" data-time="186" data-danger-zone="0.60" data-road-quality="73" data-has-gravel="true">
 <div class="mobile-route-heading">
 
 <div class="mobile-route-tags"><span class="mobile-route-tag">Tunnel ↑</span><span class="mobile-route-tag">Pinehurst ↓</span><span class="mobile-route-tag">Goldenrod Trail ↓</span></div>
@@ -31,7 +31,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <p><span class="mobile-route-label">Miles</span><br>27.15</p>
 <p><span class="mobile-route-label">Elev. Gain</span><br>2589.0 ft</p>
 <p><span class="mobile-route-label">Time</span><br>~3:10</p>
-<p><span class="mobile-route-label">Danger Zone</span><br>0.80 mi</p>
+<p><span class="mobile-route-label">Danger Zone</span><br>0.60 mi</p>
 <p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#91cf60;">73%</span></p>
 </div>
 </article>
@@ -93,16 +93,9 @@ Note that maximum speeds are based on physical model of a rider, subjected to an
   </thead>
   <tbody>
     <tr>
-      <td>12. Goldenrod Trail: steep descent</td>
-      <td>-10.7%</td>
-      <td>41.8 mph</td>
-      <td>Gravel</td>
-      <td>0.2</td>
-    </tr>
-    <tr>
-      <td>13. Goldenrod Trail: steep descent</td>
-      <td>-8.0%</td>
-      <td>46.1 mph</td>
+      <td>11. Goldenrod Trail: steep descent</td>
+      <td>-8.6%</td>
+      <td>43.6 mph</td>
       <td>Gravel</td>
       <td>0.6</td>
     </tr>
@@ -128,115 +121,94 @@ Note that maximum speeds are based on physical model of a rider, subjected to an
   <tbody>
     <tr>
       <td>TOTAL</td>
-      <td>-5.3%</td>
-      <td>46.1 mph</td>
-      <td>62%</td>
-      <td>9.1</td>
+      <td>-7.4%</td>
+      <td>43.6 mph</td>
+      <td>50%</td>
+      <td>4.2</td>
     </tr>
     <tr>
       <td>1. Skyline Boulevard: descent</td>
-      <td>-5.0%</td>
-      <td>33.6 mph</td>
-      <td>60%</td>
-      <td>0.7</td>
+      <td>-6.6%</td>
+      <td>28.7 mph</td>
+      <td>10%</td>
+      <td>0.3</td>
     </tr>
     <tr>
       <td>2. Pinehurst Road: descent</td>
-      <td>-5.5%</td>
-      <td>39.7 mph</td>
-      <td>95%</td>
-      <td>1.7</td>
+      <td>-8.5%</td>
+      <td>37.0 mph</td>
+      <td>84%</td>
+      <td>0.5</td>
     </tr>
     <tr>
       <td>3. Pinehurst Road: light descent</td>
-      <td>-2.5%</td>
-      <td>20.4 mph</td>
-      <td>100%</td>
-      <td>0.5</td>
-    </tr>
-    <tr>
-      <td>4. Pinehurst Road: light descent</td>
-      <td>-3.2%</td>
-      <td>25.7 mph</td>
+      <td>-5.9%</td>
+      <td>27.0 mph</td>
       <td>100%</td>
       <td>0.3</td>
+    </tr>
+    <tr>
+      <td>4. Pinehurst Road: descent</td>
+      <td>-7.1%</td>
+      <td>28.0 mph</td>
+      <td>100%</td>
+      <td>0.2</td>
     </tr>
     <tr>
       <td>5. Pinehurst Road: light descent</td>
-      <td>-2.6%</td>
-      <td>21.6 mph</td>
+      <td>-6.1%</td>
+      <td>27.2 mph</td>
       <td>100%</td>
-      <td>0.2</td>
+      <td>0.3</td>
     </tr>
     <tr>
       <td>6. Pinehurst Road: light descent</td>
-      <td>-4.6%</td>
-      <td>30.2 mph</td>
+      <td>-6.7%</td>
+      <td>27.4 mph</td>
       <td>100%</td>
-      <td>1.3</td>
+      <td>0.3</td>
     </tr>
     <tr>
-      <td>7. Skyline Boulevard: light descent</td>
-      <td>-3.3%</td>
-      <td>27.7 mph</td>
+      <td>7. Skyline Boulevard: descent</td>
+      <td>-7.3%</td>
+      <td>30.1 mph</td>
       <td>100%</td>
-      <td>0.5</td>
+      <td>0.3</td>
     </tr>
     <tr>
-      <td>8. Hansom Drive: descent</td>
-      <td>-6.4%</td>
-      <td>33.1 mph</td>
-      <td>60%</td>
-      <td>0.5</td>
+      <td>8. Skyline Boulevard: descent</td>
+      <td>-7.6%</td>
+      <td>31.4 mph</td>
+      <td>100%</td>
+      <td>0.3</td>
     </tr>
     <tr>
       <td>9. Skyline Boulevard: descent</td>
-      <td>-6.2%</td>
-      <td>34.1 mph</td>
-      <td>100%</td>
+      <td>-5.9%</td>
+      <td>32.1 mph</td>
+      <td>0%</td>
       <td>0.4</td>
     </tr>
     <tr>
-      <td>10. Skyline Boulevard: light descent</td>
-      <td>-4.2%</td>
-      <td>26.5 mph</td>
+      <td>10. Skyline Boulevard: descent</td>
+      <td>-7.2%</td>
+      <td>32.2 mph</td>
       <td>0%</td>
       <td>0.3</td>
     </tr>
     <tr>
-      <td>11. Skyline Boulevard: descent</td>
-      <td>-5.8%</td>
-      <td>35.0 mph</td>
-      <td>0%</td>
-      <td>0.8</td>
-    </tr>
-    <tr>
-      <td>12. Goldenrod Trail: steep descent</td>
-      <td>-10.7%</td>
-      <td>41.8 mph</td>
-      <td>Gravel</td>
-      <td>0.2</td>
-    </tr>
-    <tr>
-      <td>13. Goldenrod Trail: steep descent</td>
-      <td>-8.0%</td>
-      <td>46.1 mph</td>
+      <td>11. Goldenrod Trail: steep descent</td>
+      <td>-8.6%</td>
+      <td>43.6 mph</td>
       <td>Gravel</td>
       <td>0.6</td>
     </tr>
     <tr>
-      <td>14. Goldenrod Trail: descent</td>
-      <td>-4.5%</td>
-      <td>33.0 mph</td>
-      <td>Gravel</td>
-      <td>0.5</td>
-    </tr>
-    <tr>
-      <td>15. West Shore Trail: descent</td>
-      <td>-7.1%</td>
-      <td>38.9 mph</td>
+      <td>12. West Shore Trail: descent</td>
+      <td>-9.1%</td>
+      <td>36.5 mph</td>
       <td>0%</td>
-      <td>0.6</td>
+      <td>0.4</td>
     </tr>
   </tbody>
 </table>

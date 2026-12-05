@@ -114,24 +114,17 @@ Note that maximum speeds are based on physical model of a rider, subjected to an
   <tbody>
     <tr>
       <td>TOTAL</td>
-      <td>-6.1%</td>
-      <td>43.0 mph</td>
-      <td>59%</td>
-      <td>4.2</td>
+      <td>-7.9%</td>
+      <td>39.8 mph</td>
+      <td>52%</td>
+      <td>2.8</td>
     </tr>
     <tr>
-      <td>1. Grizzly Peak Boulevard: light descent</td>
-      <td>-3.1%</td>
-      <td>25.3 mph</td>
-      <td>88%</td>
-      <td>0.6</td>
-    </tr>
-    <tr>
-      <td>2. Claremont Avenue: steep descent</td>
-      <td>-6.6%</td>
-      <td>43.0 mph</td>
-      <td>54%</td>
-      <td>3.5</td>
+      <td>1. Claremont Avenue: steep descent</td>
+      <td>-7.9%</td>
+      <td>39.8 mph</td>
+      <td>52%</td>
+      <td>2.8</td>
     </tr>
   </tbody>
 </table>

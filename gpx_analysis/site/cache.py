@@ -24,6 +24,8 @@ ENRICHED_SEGMENTS_DERIVED_COLUMNS = {
     "hazard_raw",
     "Road Name",
     "Elevation (ft)",
+    "coast_speed_mps",
+    "coast_speed_mph",
     "Road Type",
     "Speed Limit",
     "Section",
