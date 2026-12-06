@@ -339,7 +339,6 @@ def write_quarto_config(routes: list[RouteConfig], quarto_config_path: Path) -> 
         },
         "website": {
             "title": "🚇BART Rides🚲",
-            "page-footer": "Peter Amerkhanian 2026",
             "navbar": {
                 "left": [
                     {"href": "index.qmd", "text": "Routes"},

@@ -10,7 +10,6 @@ project:
   - routes/*.qmd
 website:
   title: "\U0001F687BART Rides\U0001F6B2"
-  page-footer: Peter Amerkhanian 2026
   navbar:
     left:
     - href: index.qmd
