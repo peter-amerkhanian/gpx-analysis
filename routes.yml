@@ -15,6 +15,14 @@ routes:
     title: OAK Hills Loop
     source: gpx_data\OAK_Hills_Skyline_Loop.gpx
 
+  - slug: some-grizzly-to-inspo
+    title: Some Grizzly Peak then Inspo
+    source: gpx_data\Some_Grizzly_to_Inspo.gpx
+  
+  - slug: tunnel-to-grizzly
+    title: Tunnel to Grizzly
+    source: gpx_data\Tunnel_to_Grizzly.gpx
+
   - slug: tunnel-to-claremont-loop
     title: Quick Tunnel Trip
     source: gpx_data\Tunnel to Claremont Loop.gpx

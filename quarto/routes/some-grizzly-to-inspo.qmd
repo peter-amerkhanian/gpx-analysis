@@ -1,0 +1,367 @@
+---
+title: "Some Grizzly Peak then Inspo"
+---
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const title = document.querySelector(".quarto-title h1.title");
+  if (!title) {
+    return;
+  }
+  title.innerHTML = title.textContent.replace(
+    /(\d+% Gravel)/g,
+    '<span style="color: chocolate;">$1</span>',
+  );
+});
+</script>
+```
+
+
+
+```{=html}
+<article class="mobile-route-card" data-bart="North Berkeley" data-miles="17.33" data-elevation="1505.00" data-time="115" data-danger-zone="0.00" data-road-quality="78" data-has-gravel="false">
+<div class="mobile-route-heading">
+
+<div class="mobile-route-tags"><span class="mobile-route-tag">Spruce ↑</span><span class="mobile-route-tag">Wildcat Canyon ↓</span><span class="mobile-route-tag">Euclid ↓</span></div>
+</div>
+<div class="mobile-route-elevation" aria-hidden="true"><img src="../data/routes/some-grizzly-to-inspo/profile.svg" alt="" loading="lazy"></div>
+<div class="mobile-route-metrics">
+<p><span class="mobile-route-label">BART</span><br>North Berkeley</p>
+<p><span class="mobile-route-label">Miles</span><br>17.33</p>
+<p><span class="mobile-route-label">Elev. Gain</span><br>1505.0 ft</p>
+<p><span class="mobile-route-label">Time</span><br>~2:00</p>
+<p><span class="mobile-route-label">Danger Zone</span><br>0.00 mi</p>
+<p><span class="mobile-route-label">Road Quality</span><br><span class="mobile-route-quality" style="background-color:#91cf60;">78%</span></p>
+</div>
+</article>
+```
+::: {.panel-tabset}
+
+## Map
+
+<iframe
+  src="../data/routes/some-grizzly-to-inspo/overview_map.html"
+  style="width:100%; height:min(70vh, 560px); min-height:360px; border:none;"
+  loading="lazy"
+  allow="fullscreen"
+  webkitallowfullscreen
+  mozallowfullscreen
+  allowfullscreen
+></iframe>
+
+## Grade
+
+<iframe
+  src="../data/routes/some-grizzly-to-inspo/map.html"
+  style="width:100%; height:min(70vh, 560px); min-height:360px; border:none;"
+  loading="lazy"
+  allow="fullscreen"
+  webkitallowfullscreen
+  mozallowfullscreen
+  allowfullscreen
+></iframe>
+
+## Descents
+
+<iframe
+  src="../data/routes/some-grizzly-to-inspo/descent_chunk_map.html"
+  style="width:100%; height:min(70vh, 560px); min-height:360px; border:none;"
+  loading="lazy"
+  allow="fullscreen"
+  webkitallowfullscreen
+  mozallowfullscreen
+  allowfullscreen
+></iframe>
+
+Note that maximum speeds are based on physical model of a rider, subjected to an assumed weight and rolling resistance, coasting down the entire descent without applying the brakes.  
+
+::: {.panel-tabset}
+
+### Danger Zone 
+
+```{=html}
+<table class="dataframe table table-striped table-sm">
+  <thead>
+    <tr style="text-align: left;">
+      <th>Section</th>
+      <th>Average Grade</th>
+      <th>Max Coast Speed</th>
+      <th>Good+ Pavement</th>
+      <th>Distance (mi)</th>
+    </tr>
+  </thead>
+  <tbody>
+  </tbody>
+</table>
+```
+
+"Danger Zone" descents are those where maximum modeled coasting speed reaches above 50mph on any road, or else above 40mph on gravel roads, or those with low-quality pavement (<50% passing). 
+
+### All Descents
+
+```{=html}
+<table class="dataframe table table-striped table-sm">
+  <thead>
+    <tr style="text-align: left;">
+      <th>Section</th>
+      <th>Average Grade</th>
+      <th>Max Coast Speed</th>
+      <th>Good+ Pavement</th>
+      <th>Distance (mi)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TOTAL</td>
+      <td>-7.0%</td>
+      <td>34.8 mph</td>
+      <td>36%</td>
+      <td>2.3</td>
+    </tr>
+    <tr>
+      <td>1. Golf Course Drive: descent</td>
+      <td>-7.4%</td>
+      <td>32.8 mph</td>
+      <td>0%</td>
+      <td>0.4</td>
+    </tr>
+    <tr>
+      <td>2. Shasta Road: descent</td>
+      <td>-9.8%</td>
+      <td>34.8 mph</td>
+      <td>31%</td>
+      <td>0.4</td>
+    </tr>
+    <tr>
+      <td>3. Euclid Avenue: descent</td>
+      <td>-6.8%</td>
+      <td>32.6 mph</td>
+      <td>100%</td>
+      <td>0.6</td>
+    </tr>
+    <tr>
+      <td>4. Virginia Street: descent</td>
+      <td>-5.6%</td>
+      <td>34.2 mph</td>
+      <td>9%</td>
+      <td>0.9</td>
+    </tr>
+  </tbody>
+</table>
+```
+
+:::
+
+## Ascents
+
+<iframe
+  src="../data/routes/some-grizzly-to-inspo/chunk_map.html"
+  style="width:100%; height:min(70vh, 560px); min-height:360px; border:none;"
+  loading="lazy"
+  allow="fullscreen"
+  webkitallowfullscreen
+  mozallowfullscreen
+  allowfullscreen
+></iframe>
+
+::: {.panel-tabset}
+
+### Climbs Only
+
+```{=html}
+<table class="dataframe table table-striped table-sm">
+  <thead>
+    <tr style="text-align: left;">
+      <th>Section (avg grade)</th>
+      <th>Climb (ft)</th>
+      <th>Distance (mi)</th>
+      <th>Time (Min)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TOTAL</td>
+      <td>1,189</td>
+      <td>5.3</td>
+      <td>48 ± 21</td>
+    </tr>
+    <tr>
+      <td>1. Spruce Street (4% avg)</td>
+      <td>924</td>
+      <td>3.9</td>
+      <td>36 ± 16</td>
+    </tr>
+    <tr>
+      <td>2. Grizzly Peak Boulevard (4% avg)</td>
+      <td>171</td>
+      <td>0.8</td>
+      <td>7 ± 3</td>
+    </tr>
+    <tr>
+      <td>3. Wildcat Canyon Road (4% avg)</td>
+      <td>58</td>
+      <td>0.3</td>
+      <td>3 ± 1</td>
+    </tr>
+    <tr>
+      <td>4. Wildcat Canyon Road (2% avg)</td>
+      <td>36</td>
+      <td>0.3</td>
+      <td>2 ± 1</td>
+    </tr>
+  </tbody>
+</table>
+```
+
+### With Rest Periods
+
+```{=html}
+<table class="dataframe table table-striped table-sm">
+  <thead>
+    <tr style="text-align: left;">
+      <th>Section (avg grade)</th>
+      <th>Climb (ft)</th>
+      <th>Distance (mi)</th>
+      <th>Time (Min)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TOTAL</td>
+      <td>1,189</td>
+      <td>17.2</td>
+      <td>115 ± 42</td>
+    </tr>
+    <tr>
+      <td>flat or descent</td>
+      <td></td>
+      <td>0.5</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>1. Spruce Street (4% avg)</td>
+      <td>924</td>
+      <td>3.9</td>
+      <td>36 ± 16</td>
+    </tr>
+    <tr>
+      <td>flat or descent</td>
+      <td></td>
+      <td>0.2</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>2. Grizzly Peak Boulevard (4% avg)</td>
+      <td>171</td>
+      <td>0.8</td>
+      <td>7 ± 3</td>
+    </tr>
+    <tr>
+      <td>flat or descent</td>
+      <td></td>
+      <td>1.3</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>3. Wildcat Canyon Road (4% avg)</td>
+      <td>58</td>
+      <td>0.3</td>
+      <td>3 ± 1</td>
+    </tr>
+    <tr>
+      <td>flat or descent</td>
+      <td></td>
+      <td>0.3</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>4. Wildcat Canyon Road (2% avg)</td>
+      <td>36</td>
+      <td>0.3</td>
+      <td>2 ± 1</td>
+    </tr>
+    <tr>
+      <td>flat or descent</td>
+      <td></td>
+      <td>9.6</td>
+      <td>54</td>
+    </tr>
+  </tbody>
+</table>
+```
+
+:::
+
+## Street Quality
+
+<iframe
+  src="../data/routes/some-grizzly-to-inspo/road_quality_map.html"
+  style="width:100%; height:min(70vh, 560px); min-height:360px; border:none;"
+  loading="lazy"
+  allow="fullscreen"
+  webkitallowfullscreen
+  mozallowfullscreen
+  allowfullscreen
+></iframe>
+
+```{=html}
+<table class="dataframe table table-striped table-sm">
+  <thead>
+    <tr style="text-align: left;">
+      <th>mtc_pci_info</th>
+      <th>Miles</th>
+      <th>Percent</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Good</td>
+      <td>6.0</td>
+      <td>34.4</td>
+    </tr>
+    <tr>
+      <td>Very Good</td>
+      <td>3.1</td>
+      <td>17.6</td>
+    </tr>
+    <tr>
+      <td>Fair</td>
+      <td>2.1</td>
+      <td>12.4</td>
+    </tr>
+    <tr>
+      <td>Poor</td>
+      <td>1.8</td>
+      <td>10.2</td>
+    </tr>
+    <tr>
+      <td>Excellent</td>
+      <td>1.5</td>
+      <td>8.6</td>
+    </tr>
+    <tr>
+      <td>At Risk</td>
+      <td>1.4</td>
+      <td>7.8</td>
+    </tr>
+    <tr>
+      <td>Cycleway</td>
+      <td>0.3</td>
+      <td>1.6</td>
+    </tr>
+    <tr>
+      <td>Gravel</td>
+      <td>0.0</td>
+      <td>0.2</td>
+    </tr>
+    <tr>
+      <td>Unknown</td>
+      <td>1.2</td>
+      <td>7.2</td>
+    </tr>
+  </tbody>
+</table>
+```
+
+:::

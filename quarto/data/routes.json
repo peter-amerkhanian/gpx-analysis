@@ -388,6 +388,260 @@
       ]
     },
     {
+      "slug": "some-grizzly-to-inspo",
+      "title": "Some Grizzly Peak then Inspo",
+      "title_html": "Some Grizzly Peak then Inspo",
+      "source": "gpx_data\\Some_Grizzly_to_Inspo.gpx",
+      "reverse": false,
+      "links": {
+        "strava_effort": null
+      },
+      "media": {
+        "hero_image": null,
+        "gallery": []
+      },
+      "summary": {
+        "point_count": 1126,
+        "segment_count": 1125,
+        "distance_m": 27890.23,
+        "distance_mi": 17.33,
+        "elevation_gain_m": 459.0,
+        "elevation_gain_ft": 1505.0,
+        "elevation_loss_m": 458.0,
+        "elevation_loss_ft": 1503.0,
+        "max_elevation_m": 384.0,
+        "max_elevation_ft": 1259.0,
+        "start": {
+          "lat": 37.87476,
+          "lon": -122.28319
+        },
+        "end": {
+          "lat": 37.85326,
+          "lon": -122.27027
+        },
+        "gravel_percent": 0.2,
+        "cycleway_percent": 1.6,
+        "road_quality_score": 78,
+        "route_tags": [
+          {
+            "label": "Spruce \u2191",
+            "distance_ft": 10377.0,
+            "elevation_ft": 539.0,
+            "threshold_ft": 7000.0
+          },
+          {
+            "label": "Wildcat Canyon \u2193",
+            "distance_ft": 18329.0,
+            "elevation_ft": -205.0,
+            "threshold_ft": 13000.0
+          },
+          {
+            "label": "Euclid \u2193",
+            "distance_ft": 11533.0,
+            "elevation_ft": -553.0,
+            "threshold_ft": 11000.0
+          }
+        ],
+        "start_bart_station": "North Berkeley",
+        "end_bart_station": "Ashby",
+        "bart_station": "North Berkeley",
+        "priority_descent_mi": 0.0,
+        "estimated_time_min": 115.0,
+        "estimated_time_display": "2:00"
+      },
+      "paths": {
+        "summary": "data/routes/some-grizzly-to-inspo/summary.json",
+        "hazards": "data/routes/some-grizzly-to-inspo/hazards.json",
+        "points": "data/routes/some-grizzly-to-inspo/points.geojson",
+        "segments": "data/routes/some-grizzly-to-inspo/segments.geojson",
+        "map": "data/routes/some-grizzly-to-inspo/map.html",
+        "overview_map": "data/routes/some-grizzly-to-inspo/overview_map.html",
+        "descent_chunk_map": "data/routes/some-grizzly-to-inspo/descent_chunk_map.html",
+        "road_quality_map": "data/routes/some-grizzly-to-inspo/road_quality_map.html",
+        "chunk_map": "data/routes/some-grizzly-to-inspo/chunk_map.html",
+        "profile_svg": "data/routes/some-grizzly-to-inspo/profile.svg",
+        "page": "routes/some-grizzly-to-inspo.qmd"
+      },
+      "hazards": [
+        {
+          "hazard": "flat",
+          "hazard_label": "Flat",
+          "distance_m": 14907.0,
+          "percent": 53.0,
+          "distance_mi": 9.26
+        },
+        {
+          "hazard": "climb",
+          "hazard_label": "Climb",
+          "distance_m": 4578.0,
+          "percent": 16.0,
+          "distance_mi": 2.84
+        },
+        {
+          "hazard": "light_descent",
+          "hazard_label": "Light Descent",
+          "distance_m": 3746.0,
+          "percent": 13.0,
+          "distance_mi": 2.33
+        },
+        {
+          "hazard": "descent",
+          "hazard_label": "Descent",
+          "distance_m": 2671.0,
+          "percent": 10.0,
+          "distance_mi": 1.66
+        },
+        {
+          "hazard": "steep_climb",
+          "hazard_label": "Steep Climb",
+          "distance_m": 1472.0,
+          "percent": 5.0,
+          "distance_mi": 0.91
+        },
+        {
+          "hazard": "steep_descent",
+          "hazard_label": "Steep Descent",
+          "distance_m": 516.0,
+          "percent": 2.0,
+          "distance_mi": 0.32
+        },
+        {
+          "hazard": "TOTAL",
+          "hazard_label": "TOTAL",
+          "distance_m": 27890.0,
+          "percent": 100.0,
+          "distance_mi": 17.33
+        }
+      ]
+    },
+    {
+      "slug": "tunnel-to-grizzly",
+      "title": "Tunnel to Grizzly",
+      "title_html": "Tunnel to Grizzly",
+      "source": "gpx_data\\Tunnel_to_Grizzly.gpx",
+      "reverse": false,
+      "links": {
+        "strava_effort": null
+      },
+      "media": {
+        "hero_image": null,
+        "gallery": []
+      },
+      "summary": {
+        "point_count": 1477,
+        "segment_count": 1476,
+        "distance_m": 36278.61,
+        "distance_mi": 22.54,
+        "elevation_gain_m": 592.0,
+        "elevation_gain_ft": 1942.0,
+        "elevation_loss_m": 563.0,
+        "elevation_loss_ft": 1846.0,
+        "max_elevation_m": 510.0,
+        "max_elevation_ft": 1675.0,
+        "start": {
+          "lat": 37.80759,
+          "lon": -122.26854
+        },
+        "end": {
+          "lat": 37.8533,
+          "lon": -122.27045
+        },
+        "gravel_percent": 0.0,
+        "cycleway_percent": 0.4,
+        "road_quality_score": 65,
+        "route_tags": [
+          {
+            "label": "Tunnel \u2191",
+            "distance_ft": 9562.0,
+            "elevation_ft": 471.0,
+            "threshold_ft": 9000.0
+          },
+          {
+            "label": "Grizzly Peak \u2193",
+            "distance_ft": 39944.0,
+            "elevation_ft": -561.0,
+            "threshold_ft": 24000.0
+          },
+          {
+            "label": "Euclid \u2193",
+            "distance_ft": 11238.0,
+            "elevation_ft": -535.0,
+            "threshold_ft": 11000.0
+          }
+        ],
+        "start_bart_station": "19th St/Oakland",
+        "end_bart_station": "Ashby",
+        "bart_station": "19th St/Oakland",
+        "priority_descent_mi": 0.0,
+        "estimated_time_min": 145.0,
+        "estimated_time_display": "2:20"
+      },
+      "paths": {
+        "summary": "data/routes/tunnel-to-grizzly/summary.json",
+        "hazards": "data/routes/tunnel-to-grizzly/hazards.json",
+        "points": "data/routes/tunnel-to-grizzly/points.geojson",
+        "segments": "data/routes/tunnel-to-grizzly/segments.geojson",
+        "map": "data/routes/tunnel-to-grizzly/map.html",
+        "overview_map": "data/routes/tunnel-to-grizzly/overview_map.html",
+        "descent_chunk_map": "data/routes/tunnel-to-grizzly/descent_chunk_map.html",
+        "road_quality_map": "data/routes/tunnel-to-grizzly/road_quality_map.html",
+        "chunk_map": "data/routes/tunnel-to-grizzly/chunk_map.html",
+        "profile_svg": "data/routes/tunnel-to-grizzly/profile.svg",
+        "page": "routes/tunnel-to-grizzly.qmd"
+      },
+      "hazards": [
+        {
+          "hazard": "flat",
+          "hazard_label": "Flat",
+          "distance_m": 21383.0,
+          "percent": 59.0,
+          "distance_mi": 13.29
+        },
+        {
+          "hazard": "light_descent",
+          "hazard_label": "Light Descent",
+          "distance_m": 5569.0,
+          "percent": 15.0,
+          "distance_mi": 3.46
+        },
+        {
+          "hazard": "climb",
+          "hazard_label": "Climb",
+          "distance_m": 3565.0,
+          "percent": 10.0,
+          "distance_mi": 2.22
+        },
+        {
+          "hazard": "descent",
+          "hazard_label": "Descent",
+          "distance_m": 3080.0,
+          "percent": 8.0,
+          "distance_mi": 1.91
+        },
+        {
+          "hazard": "steep_climb",
+          "hazard_label": "Steep Climb",
+          "distance_m": 2298.0,
+          "percent": 6.0,
+          "distance_mi": 1.43
+        },
+        {
+          "hazard": "steep_descent",
+          "hazard_label": "Steep Descent",
+          "distance_m": 384.0,
+          "percent": 1.0,
+          "distance_mi": 0.24
+        },
+        {
+          "hazard": "TOTAL",
+          "hazard_label": "TOTAL",
+          "distance_m": 36279.0,
+          "percent": 100.0,
+          "distance_mi": 22.54
+        }
+      ]
+    },
+    {
       "slug": "tunnel-to-claremont-loop",
       "title": "Quick Tunnel Trip",
       "title_html": "Quick Tunnel Trip",
