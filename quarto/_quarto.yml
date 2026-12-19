@@ -18,37 +18,43 @@ website:
       text: About
     - text: Route Notes
       menu:
-      - href: routes/weeknight-alvarado-meadows-conlon.qmd
+      - href: routes/meadows_up_conlon_down.qmd
         text: Weeknight Alvarado Gravel
-      - href: routes/richmond-marin-conzelman-emb.qmd
+      - href: routes/richmond_to_marin.qmd
         text: Richmond to EMB
-      - href: routes/wildwood-bbr-loop.qmd
+      - href: routes/OAK_Hills_Skyline_Loop.qmd
         text: OAK Hills Loop
-      - href: routes/some-grizzly-to-inspo.qmd
+      - href: routes/Some_Grizzly_to_Inspo.qmd
         text: Some Grizzly Peak then Inspo
-      - href: routes/tunnel-to-grizzly.qmd
+      - href: routes/Tunnel_to_Grizzly.qmd
         text: Tunnel to Grizzly
-      - href: routes/tunnel-to-claremont-loop.qmd
+      - href: routes/Alvarado_to_Oakland.qmd
+        text: Alvarado to Oakland
+      - href: routes/bbr_to_chabot.qmd
+        text: BBR to Chabot
+      - href: routes/BBR_to_Rockridge.qmd
+        text: BBR to Rockridge
+      - href: routes/Tunnel to Claremont Loop.qmd
         text: Quick Tunnel Trip
-      - href: routes/big-50-bear.qmd
+      - href: routes/50_mi_oakland_bear.qmd
         text: 50 mile 3 Bear
-      - href: routes/gravel-ridge-ride.qmd
+      - href: routes/Gravel_Ridge_Ride.qmd
         text: Gravel Ridge Ride
-      - href: routes/berkeley-to-richmond-loop.qmd
+      - href: routes/Berkeley_to_Richmond_Loop.qmd
         text: Berkeley to Richmond Loop
-      - href: routes/merrit-to-lamorinda.qmd
+      - href: routes/Lake_Merritt_to_Moraga.qmd
         text: Lake Merritt to Lamorinda
-      - href: routes/bbr-skyline-chabot.qmd
+      - href: routes/Skyline_Ridge_to_Chabot.qmd
         text: OAK Hills Ridge Ride
-      - href: routes/three-bears-gravel-loop.qmd
+      - href: routes/Three_Wild_Bears.qmd
         text: Three Wild Bears
-      - href: routes/bbr-skyline-brandon.qmd
+      - href: routes/Butters_Canyon_to_Skyline_Ridge_to_Chabot_Loop.qmd
         text: OAK Hills round Lake Chabot
-      - href: routes/arlington-to-wildcat-creek.qmd
+      - href: routes/Arli-Spruce_to_Wildcat_Creek.qmd
         text: Arli-spruce
-      - href: routes/coyote-union-city.qmd
+      - href: routes/union_city_gravel.qmd
         text: Coyote Hills Loop
-      - href: routes/redwood-san-leandro-macarthur-bart.qmd
+      - href: routes/redwood_to_macarthur.qmd
         text: Redwood to Temescal
 format:
   html:

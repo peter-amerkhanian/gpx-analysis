@@ -1,0 +1,51 @@
+[
+  {
+    "hazard": "flat",
+    "hazard_label": "Flat",
+    "distance_m": 31056.0,
+    "percent": 48.0,
+    "distance_mi": 19.3
+  },
+  {
+    "hazard": "light_descent",
+    "hazard_label": "Light Descent",
+    "distance_m": 9009.0,
+    "percent": 14.0,
+    "distance_mi": 5.6
+  },
+  {
+    "hazard": "climb",
+    "hazard_label": "Climb",
+    "distance_m": 8543.0,
+    "percent": 13.0,
+    "distance_mi": 5.31
+  },
+  {
+    "hazard": "descent",
+    "hazard_label": "Descent",
+    "distance_m": 8154.0,
+    "percent": 12.0,
+    "distance_mi": 5.07
+  },
+  {
+    "hazard": "steep_climb",
+    "hazard_label": "Steep Climb",
+    "distance_m": 6748.0,
+    "percent": 10.0,
+    "distance_mi": 4.19
+  },
+  {
+    "hazard": "steep_descent",
+    "hazard_label": "Steep Descent",
+    "distance_m": 1820.0,
+    "percent": 3.0,
+    "distance_mi": 1.13
+  },
+  {
+    "hazard": "TOTAL",
+    "hazard_label": "TOTAL",
+    "distance_m": 65329.0,
+    "percent": 100.0,
+    "distance_mi": 40.59
+  }
+]

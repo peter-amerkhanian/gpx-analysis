@@ -1,0 +1,67 @@
+{
+  "route": {
+    "slug": "redwood_to_macarthur",
+    "source": "gpx_data/redwood_to_macarthur.gpx",
+    "title": "Redwood to Temescal",
+    "reverse": false,
+    "media": {
+      "hero_image": null,
+      "gallery": []
+    }
+  },
+  "summary": {
+    "point_count": 1320,
+    "segment_count": 1319,
+    "distance_m": 39506.21,
+    "distance_mi": 24.55,
+    "elevation_gain_m": 708.0,
+    "elevation_gain_ft": 2324.0,
+    "elevation_loss_m": 701.0,
+    "elevation_loss_ft": 2299.0,
+    "max_elevation_m": 350.0,
+    "max_elevation_ft": 1149.0,
+    "start": {
+      "lat": 37.72499,
+      "lon": -122.15587
+    },
+    "end": {
+      "lat": 37.82951,
+      "lon": -122.26642
+    },
+    "gravel_percent": 0.0,
+    "cycleway_percent": 0.0,
+    "road_quality_score": 85,
+    "route_tags": [
+      {
+        "label": "Lake Chabot",
+        "distance_ft": 16134.0,
+        "elevation_ft": 88.0,
+        "threshold_ft": 12000.0
+      },
+      {
+        "label": "Redwood Road \u2191",
+        "distance_ft": 56398.0,
+        "elevation_ft": 570.0,
+        "threshold_ft": 40000.0
+      },
+      {
+        "label": "Joaquin Miller \u2193",
+        "distance_ft": 5983.0,
+        "elevation_ft": -480.0,
+        "threshold_ft": 5900.0
+      },
+      {
+        "label": "Wildwood+Leimert \u2193",
+        "distance_ft": 6784.0,
+        "elevation_ft": -327.0,
+        "threshold_ft": 4000.0
+      }
+    ],
+    "start_bart_station": "San Leandro",
+    "end_bart_station": "MacArthur",
+    "bart_station": "San Leandro",
+    "priority_descent_mi": 0.0,
+    "estimated_time_min": 166.0,
+    "estimated_time_display": "2:50"
+  }
+}
