@@ -122,7 +122,7 @@ def build_route(
     write_json(
         route_dir / "summary.json",
         {
-            "route": asdict(route),
+            "route": {"slug": route.slug, **asdict(route)},
             "summary": summary,
         },
     )
@@ -146,7 +146,6 @@ def build_route(
         "title_html": display_title_html,
         "source": route.source,
         "reverse": route.reverse,
-        "links": asdict(route.links),
         "media": {
             "hero_image": route.media.hero_image,
             "gallery": list(route.media.gallery),

@@ -1,6 +1,6 @@
 routes:
   # Required: source. The filename without its extension becomes the slug.
-  # Optional: title, reverse, links.strava_effort, media.hero_image, media.gallery.
+  # Optional: title, reverse, media.hero_image, media.gallery.
   # Image paths are relative to quarto/, so a hero image might be images/routes/grizzly/hero.jpg.
 
   - title: Weeknight Alvarado Gravel
@@ -53,13 +53,9 @@ routes:
 
   - title: Arli-spruce
     source: gpx_data/Arli-Spruce_to_Wildcat_Creek.gpx
-    links:
-      strava_effort: https://www.strava.com/activities/18162634293
 
   - title: Coyote Hills Loop
     source: gpx_data/union_city_gravel.gpx
 
   - title: Redwood to Temescal
     source: gpx_data/redwood_to_macarthur.gpx
-    links:
-      strava_effort: https://www.strava.com/activities/18234048917

@@ -24,7 +24,7 @@ from .route_tags import (
     route_tag_segments_table,
     route_tags_from_segments,
 )
-from .routes import RouteConfig, RouteLinks, RouteMedia, load_routes
+from .routes import RouteConfig, RouteMedia, load_routes
 from .summary import (
     CYCLEWAY_HIGHLIGHT_COLOR,
     CYCLEWAY_TITLE_THRESHOLD_PERCENT,
@@ -50,7 +50,6 @@ __all__ = [
     "PROFILE_HIGHLIGHT_THRESHOLD_PERCENT",
     "ROUTE_TAG_ELEVATION_ARROW_THRESHOLD_FT",
     "RouteConfig",
-    "RouteLinks",
     "RouteMedia",
     "_route_elevation_ylim",
     "build_route",

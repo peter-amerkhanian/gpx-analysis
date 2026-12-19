@@ -4,9 +4,6 @@
     "source": "gpx_data/richmond_to_marin.gpx",
     "title": "Richmond to EMB",
     "reverse": false,
-    "links": {
-      "strava_effort": null
-    },
     "media": {
       "hero_image": null,
       "gallery": []

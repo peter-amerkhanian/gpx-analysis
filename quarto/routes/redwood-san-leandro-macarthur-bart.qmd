@@ -18,9 +18,6 @@ document.addEventListener("DOMContentLoaded", function () {
 ```
 
 
-<a href="https://www.strava.com/activities/18234048917" target="_blank" rel="noopener noreferrer">
-  <i class="fa-brands fa-strava"></i> Example Strava effort
-</a>
 
 ```{=html}
 <article class="mobile-route-card" data-bart="San Leandro" data-miles="24.55" data-elevation="2324.00" data-time="166" data-danger-zone="0.00" data-road-quality="85" data-has-gravel="false">

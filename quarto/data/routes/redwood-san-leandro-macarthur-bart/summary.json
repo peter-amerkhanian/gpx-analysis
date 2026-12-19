@@ -4,9 +4,6 @@
     "source": "gpx_data/redwood_to_macarthur.gpx",
     "title": "Redwood to Temescal",
     "reverse": false,
-    "links": {
-      "strava_effort": "https://www.strava.com/activities/18234048917"
-    },
     "media": {
       "hero_image": null,
       "gallery": []

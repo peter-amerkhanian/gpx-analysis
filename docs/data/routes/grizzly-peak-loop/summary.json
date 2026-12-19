@@ -4,9 +4,6 @@
     "source": "gpx_data/classic_grizzly.gpx",
     "title": "Grizzly Peak Loop",
     "reverse": false,
-    "links": {
-      "strava_effort": null
-    },
     "media": {
       "hero_image": null,
       "gallery": []

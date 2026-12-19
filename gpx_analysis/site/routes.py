@@ -7,11 +7,6 @@ import yaml
 
 
 @dataclass(frozen=True)
-class RouteLinks:
-    strava_effort: str | None = None
-
-
-@dataclass(frozen=True)
 class RouteMedia:
     hero_image: str | None = None
     gallery: tuple[str, ...] = ()
@@ -22,7 +17,6 @@ class RouteConfig:
     source: str
     title: str | None = None
     reverse: bool = False
-    links: RouteLinks = field(default_factory=RouteLinks)
     media: RouteMedia = field(default_factory=RouteMedia)
 
     @property
@@ -61,10 +55,6 @@ def load_routes(manifest_path: Path, root: Path) -> list[RouteConfig]:
         if not source_path.is_file():
             raise FileNotFoundError(f"Route '{slug}' source does not exist: {source_path}")
 
-        raw_links = raw_route.get("links") or {}
-        if not isinstance(raw_links, dict):
-            raise ValueError(f"Route '{slug}' links must be a mapping")
-
         raw_media = raw_route.get("media") or {}
         if not isinstance(raw_media, dict):
             raise ValueError(f"Route '{slug}' media must be a mapping")
@@ -89,9 +79,6 @@ def load_routes(manifest_path: Path, root: Path) -> list[RouteConfig]:
                 source=source,
                 title=(str(raw_route.get("title", "")).strip() or None),
                 reverse=bool(raw_route.get("reverse", False)),
-                links=RouteLinks(
-                    strava_effort=(str(raw_links.get("strava_effort", "")).strip() or None),
-                ),
                 media=RouteMedia(
                     hero_image=hero_image,
                     gallery=gallery_items,

@@ -4,9 +4,6 @@
     "source": "gpx_data\\redwood_big_gravel_ride.gpx",
     "title": "Redwood to Richmond",
     "reverse": false,
-    "links": {
-      "strava_effort": null
-    },
     "media": {
       "hero_image": null,
       "gallery": []

@@ -4,9 +4,6 @@
     "source": "gpx_data\\civic_center_to_point_bonita.gpx",
     "title": "Point Bonita Loop",
     "reverse": false,
-    "links": {
-      "strava_effort": null
-    },
     "media": {
       "hero_image": null,
       "gallery": []

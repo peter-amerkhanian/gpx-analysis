@@ -252,7 +252,6 @@ def write_route_page(
             "templates/route-page.qmd.j2",
             title=str(route_bundle["title"]),
             hero_image=route.media.hero_image,
-            strava_effort=route.links.strava_effort,
             summary_card_html="\n".join(summary_card(route_bundle, path_prefix="../", title=False)),
             overview_map_src=f"../{route_bundle['paths']['overview_map']}",
             map_src=f"../{route_bundle['paths']['map']}",

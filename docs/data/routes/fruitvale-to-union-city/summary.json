@@ -4,9 +4,6 @@
     "source": "gpx_data\\Some_South_Bay.gpx",
     "title": "Some South Bay",
     "reverse": false,
-    "links": {
-      "strava_effort": null
-    },
     "media": {
       "hero_image": null,
       "gallery": []

@@ -6,9 +6,6 @@
       "title_html": "Weeknight Alvarado Gravel <span><span style=\"color: chocolate;\">(60% Gravel)</span></span>",
       "source": "gpx_data\\meadows_up_conlon_down.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": null
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -139,9 +136,6 @@
       "title_html": "Richmond to EMB <span><span style=\"color: forestgreen;\">(49% Cycleway)</span></span>",
       "source": "gpx_data/richmond_to_marin.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": null
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -260,9 +254,6 @@
       "title_html": "OAK Hills Loop",
       "source": "gpx_data\\OAK_Hills_Skyline_Loop.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": null
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -393,9 +384,6 @@
       "title_html": "Some Grizzly Peak then Inspo",
       "source": "gpx_data\\Some_Grizzly_to_Inspo.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": null
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -520,9 +508,6 @@
       "title_html": "Tunnel to Grizzly",
       "source": "gpx_data\\Tunnel_to_Grizzly.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": null
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -647,9 +632,6 @@
       "title_html": "Quick Tunnel Trip",
       "source": "gpx_data\\Tunnel to Claremont Loop.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": null
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -768,9 +750,6 @@
       "title_html": "50 mile 3 Bear",
       "source": "gpx_data\\50_mi_oakland_bear.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": null
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -901,9 +880,6 @@
       "title_html": "Gravel Ridge Ride <span><span style=\"color: chocolate;\">(45% Gravel)</span></span>",
       "source": "gpx_data\\Gravel_Ridge_Ride.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": null
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -1040,9 +1016,6 @@
       "title_html": "Berkeley to Richmond Loop <span><span style=\"color: chocolate;\">(29% Gravel)</span>, <span style=\"color: forestgreen;\">(26% Cycleway)</span></span>",
       "source": "gpx_data\\Berkeley_to_Richmond_Loop.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": null
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -1161,9 +1134,6 @@
       "title_html": "Lake Merritt to Lamorinda <span><span style=\"color: forestgreen;\">(27% Cycleway)</span></span>",
       "source": "gpx_data\\Lake_Merritt_to_Moraga.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": null
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -1288,9 +1258,6 @@
       "title_html": "OAK Hills Ridge Ride <span><span style=\"color: chocolate;\">(11% Gravel)</span></span>",
       "source": "gpx_data\\Skyline_Ridge_to_Chabot.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": null
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -1415,9 +1382,6 @@
       "title_html": "Three Wild Bears <span><span style=\"color: chocolate;\">(20% Gravel)</span></span>",
       "source": "gpx_data\\Three_Wild_Bears.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": null
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -1548,9 +1512,6 @@
       "title_html": "OAK Hills round Lake Chabot <span><span style=\"color: chocolate;\">(20% Gravel)</span></span>",
       "source": "gpx_data\\Butters_Canyon_to_Skyline_Ridge_to_Chabot_Loop.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": null
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -1687,9 +1648,6 @@
       "title_html": "Arli-spruce <span><span style=\"color: chocolate;\">(25% Gravel)</span></span>",
       "source": "gpx_data\\Arli-Spruce_to_Wildcat_Creek.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": "https://www.strava.com/activities/18162634293"
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -1814,9 +1772,6 @@
       "title_html": "Coyote Hills Loop <span><span style=\"color: chocolate;\">(66% Gravel)</span></span>",
       "source": "gpx_data\\union_city_gravel.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": null
-      },
       "media": {
         "hero_image": null,
         "gallery": []
@@ -1935,9 +1890,6 @@
       "title_html": "Redwood to Temescal",
       "source": "gpx_data/redwood_to_macarthur.gpx",
       "reverse": false,
-      "links": {
-        "strava_effort": "https://www.strava.com/activities/18234048917"
-      },
       "media": {
         "hero_image": null,
         "gallery": []
