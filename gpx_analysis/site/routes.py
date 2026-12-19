@@ -19,7 +19,6 @@ class RouteMedia:
 
 @dataclass(frozen=True)
 class RouteConfig:
-    slug: str
     source: str
     title: str | None = None
     reverse: bool = False
@@ -27,11 +26,15 @@ class RouteConfig:
     media: RouteMedia = field(default_factory=RouteMedia)
 
     @property
+    def slug(self) -> str:
+        return Path(self.source).stem
+
+    @property
     def display_title(self) -> str:
         if self.title:
             return self.title
 
-        stem = Path(self.source).stem.replace("_", " ").replace("-", " ")
+        stem = self.slug.replace("_", " ").replace("-", " ")
         return " ".join(part.capitalize() for part in stem.split())
 
 
@@ -47,17 +50,15 @@ def load_routes(manifest_path: Path, root: Path) -> list[RouteConfig]:
         if not isinstance(raw_route, dict):
             raise ValueError(f"Route entry #{index} in {manifest_path} must be a mapping")
 
-        slug = str(raw_route.get("slug", "")).strip()
-        source = str(raw_route.get("source", "")).strip()
-        if not slug:
-            raise ValueError(f"Route entry #{index} in {manifest_path} is missing 'slug'")
+        source = str(raw_route.get("source") or "").strip().replace("\\", "/")
+        if not source:
+            raise ValueError(f"Route entry #{index} in {manifest_path} is missing 'source'")
+        slug = Path(source).stem
         if slug in seen_slugs:
             raise ValueError(f"Duplicate route slug '{slug}' in {manifest_path}")
-        if not source:
-            raise ValueError(f"Route '{slug}' in {manifest_path} is missing 'source'")
 
         source_path = root / source
-        if not source_path.exists():
+        if not source_path.is_file():
             raise FileNotFoundError(f"Route '{slug}' source does not exist: {source_path}")
 
         raw_links = raw_route.get("links") or {}
@@ -85,7 +86,6 @@ def load_routes(manifest_path: Path, root: Path) -> list[RouteConfig]:
 
         routes.append(
             RouteConfig(
-                slug=slug,
                 source=source,
                 title=(str(raw_route.get("title", "")).strip() or None),
                 reverse=bool(raw_route.get("reverse", False)),

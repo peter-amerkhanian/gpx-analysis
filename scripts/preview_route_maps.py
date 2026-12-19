@@ -9,11 +9,11 @@ Example notebook usage from the repository root::
     )
     from IPython.display import display
 
-    maps = build_route_map_previews("wildwood-bbr-loop")
+    maps = build_route_map_previews("OAK_Hills_Skyline_Loop")
     display_route_map_previews(maps)
 
     preview = recompute_route_preview(
-        "wildwood-bbr-loop",
+        "OAK_Hills_Skyline_Loop",
         map_names=["descent_chunk"],
     )
     preview["analytics"]["descent_sections"]

@@ -1,72 +1,65 @@
 routes:
-  # Required: slug, source.
+  # Required: source. The filename without its extension becomes the slug.
   # Optional: title, reverse, links.strava_effort, media.hero_image, media.gallery.
   # Image paths are relative to quarto/, so a hero image might be images/routes/grizzly/hero.jpg.
 
-  - slug: weeknight-alvarado-meadows-conlon
-    title: Weeknight Alvarado Gravel
-    source: gpx_data\meadows_up_conlon_down.gpx
+  - title: Weeknight Alvarado Gravel
+    source: gpx_data/meadows_up_conlon_down.gpx
 
-  - slug: richmond-marin-conzelman-emb
-    title: Richmond to EMB
+  - title: Richmond to EMB
     source: gpx_data/richmond_to_marin.gpx
 
-  - slug: wildwood-bbr-loop
-    title: OAK Hills Loop
-    source: gpx_data\OAK_Hills_Skyline_Loop.gpx
+  - title: OAK Hills Loop
+    source: gpx_data/OAK_Hills_Skyline_Loop.gpx
 
-  - slug: some-grizzly-to-inspo
-    title: Some Grizzly Peak then Inspo
-    source: gpx_data\Some_Grizzly_to_Inspo.gpx
-  
-  - slug: tunnel-to-grizzly
-    title: Tunnel to Grizzly
-    source: gpx_data\Tunnel_to_Grizzly.gpx
+  - title: Some Grizzly Peak then Inspo
+    source: gpx_data/Some_Grizzly_to_Inspo.gpx
 
-  - slug: tunnel-to-claremont-loop
-    title: Quick Tunnel Trip
-    source: gpx_data\Tunnel to Claremont Loop.gpx
+  - title: Tunnel to Grizzly
+    source: gpx_data/Tunnel_to_Grizzly.gpx
 
-  - slug: big-50-bear
-    title: 50 mile 3 Bear
-    source: gpx_data\50_mi_oakland_bear.gpx
+  - title: Alvarado to Oakland
+    source: gpx_data/Alvarado_to_Oakland.gpx
+  
+  - title: BBR to Chabot
+    source: gpx_data/bbr_to_chabot.gpx
 
-  - slug: gravel-ridge-ride
-    title: Gravel Ridge Ride
-    source: gpx_data\Gravel_Ridge_Ride.gpx
-  
-  - slug: berkeley-to-richmond-loop
-    title: Berkeley to Richmond Loop
-    source: gpx_data\Berkeley_to_Richmond_Loop.gpx
-  
-  - slug: merrit-to-lamorinda
-    title: Lake Merritt to Lamorinda
-    source: gpx_data\Lake_Merritt_to_Moraga.gpx
-  
-  - slug: bbr-skyline-chabot
-    title: OAK Hills Ridge Ride
-    source: gpx_data\Skyline_Ridge_to_Chabot.gpx
-  
-  - slug: three-bears-gravel-loop
-    title: Three Wild Bears
-    source: gpx_data\Three_Wild_Bears.gpx
-  
-  - slug: bbr-skyline-brandon
-    title: OAK Hills round Lake Chabot
-    source: gpx_data\Butters_Canyon_to_Skyline_Ridge_to_Chabot_Loop.gpx
+  - title: BBR to Rockridge
+    source: gpx_data/BBR_to_Rockridge.gpx
 
-  - slug: arlington-to-wildcat-creek
-    title: Arli-spruce 
-    source: gpx_data\Arli-Spruce_to_Wildcat_Creek.gpx
+  - title: Quick Tunnel Trip
+    source: gpx_data/Tunnel to Claremont Loop.gpx
+
+  - title: 50 mile 3 Bear
+    source: gpx_data/50_mi_oakland_bear.gpx
+
+  - title: Gravel Ridge Ride
+    source: gpx_data/Gravel_Ridge_Ride.gpx
+
+  - title: Berkeley to Richmond Loop
+    source: gpx_data/Berkeley_to_Richmond_Loop.gpx
+
+  - title: Lake Merritt to Lamorinda
+    source: gpx_data/Lake_Merritt_to_Moraga.gpx
+
+  - title: OAK Hills Ridge Ride
+    source: gpx_data/Skyline_Ridge_to_Chabot.gpx
+
+  - title: Three Wild Bears
+    source: gpx_data/Three_Wild_Bears.gpx
+
+  - title: OAK Hills round Lake Chabot
+    source: gpx_data/Butters_Canyon_to_Skyline_Ridge_to_Chabot_Loop.gpx
+
+  - title: Arli-spruce
+    source: gpx_data/Arli-Spruce_to_Wildcat_Creek.gpx
     links:
       strava_effort: https://www.strava.com/activities/18162634293
-  
-  - slug: coyote-union-city
-    title: Coyote Hills Loop
-    source: gpx_data\union_city_gravel.gpx
 
-  - slug: redwood-san-leandro-macarthur-bart
-    title: Redwood to Temescal
+  - title: Coyote Hills Loop
+    source: gpx_data/union_city_gravel.gpx
+
+  - title: Redwood to Temescal
     source: gpx_data/redwood_to_macarthur.gpx
     links:
       strava_effort: https://www.strava.com/activities/18234048917

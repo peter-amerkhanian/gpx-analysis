@@ -13,7 +13,7 @@ The project has three layers:
 The main build path is:
 
 1. Add or update GPX files under `gpx_data/`.
-2. Register each published route in `routes.yml` with a `slug`, `source`, and optional metadata like title, reverse direction, Strava link, and images.
+2. Register each published route in `routes.yml` with a `source` and optional metadata like title, reverse direction, Strava link, and images.
 3. Run `build_quarto_data.py`.
 4. The build script loads the manifest, analyzes each GPX route, writes per-route data artifacts into `quarto/data/routes/<slug>/`, and regenerates the Quarto pages and navbar config.
 5. Quarto renders the generated site from `quarto/` into `docs/`.
@@ -170,13 +170,14 @@ The grade, descent chunk, and ascent chunk maps show gravel segments by default 
 
 `routes.yml` is the source of truth for published routes. Each route supports:
 
-- `slug`: stable output id used for filenames and URLs
 - `source`: GPX path relative to the repo root
 - `title`: optional display title
 - `reverse`: optional boolean to reverse point order before analysis
 - `links.strava_effort`: optional external ride link shown on the route page
 - `media.hero_image`: optional image path relative to `quarto/`
 - `media.gallery`: optional list of image paths relative to `quarto/`
+
+The slug is the source filename without its extension. For example, `gpx_data/OAK_Hills_Skyline_Loop.gpx` produces `OAK_Hills_Skyline_Loop`. Renaming the file changes the route URL.
 
 The loader validates duplicate slugs, missing GPX files, and missing media files before the build continues.
 
